@@ -1,0 +1,33 @@
+# Временные файлы Pytest
+.pytest_cache/
+.pytest/
+cache/
+
+# Результаты и отчеты Allure (их не нужно пушить в репозиторий)
+allure-results/
+allure-report/
+
+# Окружение Python (виртуальные среды)
+venv/
+.venv/
+env/
+ENV/
+
+# Кэш скомпилированного Python-кода
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Настройки сред разработки (IDE)
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Системные файлы операционных систем
+.DS_Store
+Thumbs.db
